@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #171a23; 
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+#container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1000px;
+    gap: 80px; 
+}
+
+#container > img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+#coin-container {
+    flex: 1;
+    max-width: 400px; 
+}
+
+
+.coin-input-container {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+    text-transform: uppercase; 
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.coin-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    color: #333; 
+    background-color: #ffffff; 
+    outline: none;
+    display: block;
+}
+
+
+#form-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #8C52FF; 
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: background 0.3s;
+}
+
+#form-btn:hover {
+    background-color: #7230ea;
+}
+
+
+#coin-info {
+    margin-top: 20px;
+}
+
+.info {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #ffffff; 
+    font-weight: 400;
+}
+
+.price {
+    font-weight: 700; 
+    margin-left: 5px;
+}
+
+
+@media (max-width: 850px) {
+    #container {
+        flex-direction: column; 
+        text-align: center;
+        gap: 40px;
+    }
+
+    #container > img {
+        max-width: 250px;
+    }
+
+    #coin-container {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    label {
+        text-align: left; 
+    }
+    
+    .info {
+        text-align: left;
+    }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <title>Cotizador</title>
+</head>
+<body>
+    <div id="container"> 
+        <img src="img/crypto.svg" alt="">
+        <div id="coin-container">
+           <form id="coin-form">
+            <div class="coin-input-container">
+            <label for="coin">ELIGE TU MONEDA</label>
+                <select class="coin-input" id="coin">
+                    <option selected disabled value=""> Selecciona una moneda</option>
+                    <option value="USD">DOLAR</option>
+                    <option value="EUR">EURO</option>
+                    <option value="ARS">PESOS ARGENTINOS</option>
+                    <option value="VES">BOLIVARES</option>
+
+                </select>
+                
+            </div>
+         
+            <div class="coin-input-container">
+            <label for="crypto">ELIGE TU CRYPTO MONEDA</label>
+                <select class="coin-input" id="crypto">
+                    <option selected disabled value=""> Selecciona tu crypto  moneda </option>
+                    <option value="BTC">BITCOIN</option>
+                    <option value="ETH">ETHEREUM</option>
+                    <option value="AXS">AXS</option>
+                    <option value="BNB">BINANCE</option>
+
+                </select>
+            </div>
+
+            <div class="coin-input-container">
+            <label for="amount">COLOQUE EL MONTO</label>
+                <input type="text" class="coin-input" id="amount" placeholder="monto">
+            </div>
+            <button id="form-btn" type="submit">COTIZAR</button>
+
+            <div id="coin-info"> 
+                <p class="info"> El precio es: <span class="price"></span></p>
+                <p class="info"> El precio mas alto es: <span class="price"></span></p>
+                <p class="info"> El precio mas bajo es: <span class="price"></span></p>
+                <p class="info"> Variacion 24H: <span class="price">  </span></p>         
+                <p class="info"> Puede comprar:  <span class="price"></span></p>  
+             </div>
+           </form>
+        </div>
+    </div>
+        
+        <script src="index.js"></script>
+    
+</body>
+</html>
